@@ -17,7 +17,8 @@
 ```
 
 ```scheme
-('is a symbol XD')
+('is a symbol XD') ; it's a comment
+; line comment
 ("symbol".symbol.symbol::symbol)
 ```
 
@@ -85,4 +86,7 @@
 
 表达式其他地方出现的任何不以
 ' " 0-9 # : ( 开头的都作为符号，以空白字符或 ) 终止
+
+注释：
+状态为 expecting_switch 时遇到 `;` 即无记录等待 `\n`
 ```
